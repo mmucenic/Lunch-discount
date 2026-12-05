@@ -1,5 +1,22 @@
 [
   {
+    "id": "vc-8-1796497734742",
+    "restaurant": "wagamama",
+    "tagline": "Special Offers with Newsletter Sign-ups at wagamama",
+    "description": "Special Offers with Newsletter Sign-ups at wagamama",
+    "dealType": "percentage",
+    "discountLabel": "Special offer",
+    "cuisine": "other",
+    "priceRange": "££",
+    "validDays": [
+      "everyday"
+    ],
+    "url": "https://www.vouchercodes.co.uk/restaurant-vouchers.html",
+    "location": "Canary Wharf",
+    "source": "scraped",
+    "imageEmoji": "🎟️"
+  },
+  {
     "id": "bsky-at---did-plc-kw6nwhkguyj2lxczj7wimlnu-app-bsky-feed-post-3muw4kkdzsm2e",
     "restaurant": "London Food Briefly",
     "tagline": "Isso Prawn Crazy expands from a 16-seat Colombo prawn restaurant to multiple Sri",
